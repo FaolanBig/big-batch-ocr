@@ -1,1 +1,1 @@
-cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && sudo docker build -t "ocr_batch_sequencial:v1.3.0-rc" .
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && sudo docker build -t "ocr_batch_sequencial:v1.3.0" .
